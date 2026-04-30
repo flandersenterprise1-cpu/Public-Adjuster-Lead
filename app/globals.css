@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://api.mapbox.com/mapbox-gl-js/v3.7.0/mapbox-gl.css");
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background: #0a0a0a;
+  color: #f5f5f5;
+}
